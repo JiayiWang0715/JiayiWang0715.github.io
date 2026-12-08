@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jiayi Wang</title>
+<meta name="description" content="Jiayi Wang (王嘉仪): AI, robotics, product and data. Physics & philosophy at Columbia, M.S. EE. Also photos, hiking, ukulele and too much chocolate.">
+<script>try{var l=localStorage.getItem("lang")}catch(e){}document.documentElement.dataset.lang=(l==="en"||l==="zh")?l:(/^zh/i.test(navigator.language||"")?"zh":"en");</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2c8 0 14 6 14 14s-6 14-14 14H2V16C2 8 8 2 16 2z' fill='%23b98d6f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/home.css">
+</head>
+<body>
+<span hidden data-title-en="Jiayi Wang" data-title-zh="王嘉仪 Jiayi Wang"></span>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./"><span class="blob" aria-hidden="true"></span>Jiayi</a>
+    <nav class="nav">
+      <a class="hide-sm" href="#about"><span class="en">About</span><span class="zh">关于</span></a>
+      <a class="hide-sm" href="#path"><span class="en">Path</span><span class="zh">经历</span></a>
+      <a class="hide-sm" href="#work"><span class="en">Work</span><span class="zh">项目</span></a>
+      <a class="hide-sm" href="#life"><span class="en">Life</span><span class="zh">生活</span></a>
+      <a class="hide-sm" href="#hi"><span class="en">Contact</span><span class="zh">联系</span></a>
+      <span class="toggle" role="group" aria-label="Language"><button type="button" data-set-lang="en" aria-pressed="false">EN</button><button type="button" data-set-lang="zh" aria-pressed="false">中文</button></span>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <canvas class="hero-net" id="net" aria-hidden="true"></canvas>
+    <div class="wrap hero-grid">
+      <div class="portrait" aria-hidden="false">
+        <span class="shape s1"></span><span class="shape s2"></span><span class="shape s3"></span>
+        <img src="assets/img/jiayi.jpg" alt="Jiayi Wang 王嘉仪" width="240" height="240"
+             onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'portrait-fallback',textContent:'JW'}))">
+      </div>
+      <div class="hero-text">
+        <p class="fullname">Jiayi Wang · 王嘉仪</p>
+        <h1>
+          <span class="en">Hi! <span class="wave">👋</span> I'm <span class="scribble">Jiayi<svg viewBox="0 0 220 24" preserveAspectRatio="none" aria-hidden="true"><path d="M3 15 C 50 5, 110 4, 217 11 M 12 21 C 70 13, 140 13, 200 18"/></svg></span></span>
+          <span class="zh">嗨 <span class="wave">👋</span> 我是 <span class="scribble">Jiayi<svg viewBox="0 0 220 24" preserveAspectRatio="none" aria-hidden="true"><path d="M3 15 C 50 5, 110 4, 217 11 M 12 21 C 70 13, 140 13, 200 18"/></svg></span></span>
+        </h1>
+        <p class="typed" aria-live="off"><span class="en">I </span><span class="zh">我</span><span id="typed"></span><span class="caret" aria-hidden="true">|</span></p>
+        <div class="hero-links">
+          <a class="pill" href="https://www.linkedin.com/in/jiayi-wang-450965293"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.15-.02-2.64-1.6-2.64-1.62 0-1.86 1.26-1.86 2.56v4.92h-4v-11Z"/></svg>LinkedIn</a>
+          <a class="pill" href="https://github.com/JiayiWang0715"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.66 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>GitHub</a>
+          <a class="pill" href="mailto:iyaijelle@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.2L4.4 7H4v.6l8 5.6 8-5.6V7h-.4L12 12.2Z"/></svg>Email</a>
+        </div>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#about" aria-label="Scroll down">↓</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="block block-paper">
+    <div class="wrap about-grid">
+      <div class="about-text">
+        <h2><span class="hl hl-clay"><span class="en">Who is this? 🤔</span><span class="zh">这是谁？🤔</span></span></h2>
+        <p class="big">
+          <span class="en">I studied <b>physics and philosophy</b> at Columbia, then stayed for an <b>M.S. in Electrical Engineering</b> 🎓. Physics taught me to trust models and data. Philosophy taught me to ask whether we're solving the right problem in the first place.</span>
+          <span class="zh">我本科在哥大读<b>物理和哲学</b>，后来留下来读<b>电子工程硕士</b> 🎓。物理让我习惯用模型和数据看问题，哲学让我总想先问一句：我们到底在解决什么问题？</span>
+        </p>
+        <p class="big">
+          <span class="en">Since then I've worked on robots 🤖, AI agents, data products for beekeepers 🐝, and investment research. It looks scattered on paper, but it's one habit: I like finding where technology, the real world and what people actually need meet.</span>
+          <span class="zh">之后做过机器人 🤖、AI agent、给养蜂人用的数据产品 🐝，还做过投资研究。写在纸上看着有点散，其实是同一个习惯：我喜欢找技术、真实世界和人真正的需求交汇的那个点。</span>
+        </p>
+        <p class="big">
+          <span class="en">Off the clock I'm usually taking photos 📷, hiking somewhere green, playing ukulele, or eating chocolate. Often all at once.</span>
+          <span class="zh">不工作的时候，我多半在拍照 📷、在山里走路、弹尤克里里，或者在吃巧克力。经常同时进行。</span>
+        </p>
+        <blockquote class="motto">
+          <span class="en">"I want to understand how things work, and then imagine how they could work differently."</span>
+          <span class="zh">「我想理解世界如何运转，也想象它还可以怎样不同。」</span>
+        </blockquote>
+      </div>
+      <div class="sticker-board">
+        <p class="board-label"><span class="en">At work</span><span class="zh">工作时</span></p>
+        <div class="stickers">
+          <span class="sticker" style="--r:-5deg;--bg:var(--ink);--fg:var(--paper)">AI Agents</span>
+          <span class="sticker" style="--r:4deg;--bg:var(--sage)"><span class="en">Robotics 🤖</span><span class="zh">机器人 🤖</span></span>
+          <span class="sticker" style="--r:-3deg;--bg:var(--surface)">Computer Vision</span>
+          <span class="sticker" style="--r:6deg;--bg:var(--rose)"><span class="en">Evaluation ✅</span><span class="zh">评测 ✅</span></span>
+          <span class="sticker" style="--r:-6deg;--bg:var(--sand)"><span class="en">AI Product</span><span class="zh">AI 产品</span></span>
+          <span class="sticker" style="--r:3deg;--bg:var(--surface)"><span class="en">Data & Business</span><span class="zh">数据与商业</span></span>
+        </div>
+        <p class="board-label"><span class="en">Off the clock</span><span class="zh">工作以外</span></p>
+        <div class="stickers">
+          <span class="sticker" style="--r:4deg;--bg:var(--clay);--fg:var(--paper)"><span class="en">Photography 📷</span><span class="zh">摄影 📷</span></span>
+          <span class="sticker" style="--r:-4deg;--bg:var(--sage)"><span class="en">Hiking 🌲</span><span class="zh">徒步 🌲</span></span>
+          <span class="sticker" style="--r:5deg;--bg:var(--surface)"><span class="en">Ukulele 🎶</span><span class="zh">尤克里里 🎶</span></span>
+          <span class="sticker" style="--r:-3deg;--bg:var(--rose)"><span class="en">Chocolate 🍫</span><span class="zh">巧克力 🍫</span></span>
+          <span class="sticker" style="--r:3deg;--bg:var(--sand)"><span class="en">Films & books 🎬</span><span class="zh">电影和文学 🎬</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PATH -->
+  <section id="path" class="block block-oat">
+    <div class="wrap">
+      <h2 class="sec-title"><span class="hl hl-ink"><span class="en">How I got here 🗺️</span><span class="zh">一路走来 🗺️</span></span></h2>
+      <p class="sec-sub"><span class="en">Shanghai → New York. A few rooms I've worked in, and what each one taught me.</span><span class="zh">上海 → 纽约。待过的几个地方，以及每个地方教会我的事。</span></p>
+
+      <div class="path">
+        <div class="path-group">
+          <h3 class="path-head"><span class="en">School</span><span class="zh">读书</span></h3>
+          <div class="path-cards">
+          <article class="stop">
+            <div class="stop-top"><h4>Columbia University</h4><span class="chip"><span class="en">expected Feb 2027</span><span class="zh">预计 2027 年 2 月毕业</span></span></div>
+            <p class="stop-role">M.S. Electrical Engineering</p>
+            <p><span class="en">AI, machine learning, signal processing and robotics. Mostly: how a model senses the world, makes a call, and survives inside a real system.</span><span class="zh">人工智能、机器学习、信号处理和机器人。说到底就是：模型怎么感知环境、做判断，然后在真实系统里活下来。</span></p>
+          </article>
+          <article class="stop">
+            <div class="stop-top"><h4>Columbia University</h4><span class="chip">GPA 3.8</span></div>
+            <p class="stop-role">B.A. Physics & Philosophy</p>
+            <p><span class="en">Two subjects that look far apart and turned out to be one way of thinking: evidence and models on one side, "wait, what are we assuming?" on the other.</span><span class="zh">两个看起来离得很远的专业，最后变成了同一种思考方式：一边是证据和模型，一边是「等等，我们默认了什么？」</span></p>
+          </article>
+          </div>
+        </div>
+
+        <div class="path-group">
+          <h3 class="path-head"><span class="en">Research</span><span class="zh">研究</span></h3>
+          <div class="path-cards">
+          <article class="stop">
+            <div class="stop-top"><h4><span class="en">Robotics research</span><span class="zh">机器人研究</span></h4><span class="chip">🤖</span></div>
+            <p class="stop-role"><span class="en">Research Assistant · diffusion-based planning</span><span class="zh">科研助理 · 基于扩散模型的规划</span></p>
+            <p><span class="en">Ran experiments on using diffusion models to plan robot motion, and watched what happens when a method that works in simulation meets sensor noise, control error and real hardware. Spoiler: things drift. That gap is what got me hooked on Physical AI and on evaluating systems in the real world.</span><span class="zh">做用扩散模型给机器人规划动作的实验，也亲眼看到一个在仿真里成立的方法，碰上传感器噪声、控制误差和真实硬件之后会发生什么。剧透：会跑偏。正是这道鸿沟让我迷上了 Physical AI，以及怎么在真实环境里评估一个系统。</span></p>
+          </article>
+          </div>
+        </div>
+
+        <div class="path-group">
+          <h3 class="path-head"><span class="en">Work</span><span class="zh">工作</span></h3>
+          <div class="path-cards">
+          <article class="stop">
+            <div class="stop-top"><h4>Flowith</h4><span class="chip"><span class="en">AI product & agents</span><span class="zh">AI 产品与 Agent</span></span></div>
+            <p><span class="en">Designed agent workflows for growth: an "AI Marketing Growth Office" that runs from competitor research to a 7-day content plan, human review and analytics. A trend-to-content pipeline I worked on ran for over two weeks, shipped 10+ reviewed posts and helped a brand-new X account pass 300K impressions. 📈</span><span class="zh">设计面向增长的 Agent 工作流：「AI Marketing Growth Office」从竞品研究一路串到七天内容计划、人工审核和数据分析。参与的趋势到内容流程连续跑了两周多，产出十几篇审核过的内容，帮一个新的 X 账号拿到 30 万以上的累计曝光 📈</span></p>
+          </article>
+          <article class="stop">
+            <div class="stop-top"><h4>PollenPal</h4><span class="chip"><span class="en">software & data product</span><span class="zh">软件与数据产品</span></span></div>
+            <p><span class="en">Built data and AI features for beekeepers 🐝: hive inspections, camera data, bee traffic, device sensors and weather, turned into one answer: does this hive need you right now? Also spent a lot of time debugging swapped devices, missing sensors and misaligned timestamps. Real data is messy.</span><span class="zh">给养蜂人做数据和 AI 功能 🐝：把蜂箱检查、摄像头数据、蜂群流量、设备传感器和天气合成一个回答——这箱蜂现在需不需要你？也花了很多时间排查设备更换、传感器缺失、时间对不齐这些问题。真实数据就是很乱。</span></p>
+          </article>
+          <article class="stop">
+            <div class="stop-top"><h4>CDF Capital <span class="zh-name">创东方</span></h4><span class="chip"><span class="en">investment research</span><span class="zh">投资研究</span></span></div>
+            <p><span class="en">Industry research on AI applications, semiconductors, autos and laser engraving, plus founder interviews. Biggest lesson: "the tech works", "the business works" and "it's worth investing in" are three different questions.</span><span class="zh">做 AI 应用、半导体、汽车、激光雕刻等方向的行业研究，也参加创始人访谈。最大的收获：「技术成立」「商业成立」「值得投」是三个不同的问题。</span></p>
+          </article>
+          <article class="stop">
+            <div class="stop-top"><h4>Foxx Development</h4><span class="chip"><span class="en">smart buildings & IoT</span><span class="zh">智慧楼宇与 IoT</span></span></div>
+            <p><span class="en">Worked on smart-building and IoT scenarios, with real devices and real sensor data from real buildings.</span><span class="zh">参与智慧楼宇和 IoT 场景，接触真实建筑里的设备和传感器数据。</span></p>
+          </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work" class="block block-paper">
+    <div class="wrap">
+      <h2 class="sec-title"><span class="hl hl-ink"><span class="en">Things I've built 🔧</span><span class="zh">做过的东西 🔧</span></span></h2>
+      <p class="sec-sub"><span class="en">Two I'm proudest of, then a few more.</span><span class="zh">先放最骄傲的两个，后面还有几个。</span></p>
+
+      <div class="duo">
+        <article class="big-card">
+          <div class="art art-anchor" aria-hidden="true">
+            <span class="a-circle"></span><span class="a-rect"></span>
+            <svg viewBox="0 0 160 120"><path d="M20 22 h78 a10 10 0 0 1 10 10 v26 a10 10 0 0 1 -10 10 h-56 l-14 12 v-12 h-8 a10 10 0 0 1 -10 -10 v-26 a10 10 0 0 1 10 -10z" fill="#fffdf9" stroke="#2b2622" stroke-width="4"/><rect x="26" y="34" width="56" height="7" rx="3" fill="#cfc0aa"/><rect x="26" y="48" width="40" height="7" rx="3" fill="#cfc0aa"/><path d="M70 58 h70 a8 8 0 0 1 8 8 v24 a8 8 0 0 1 -8 8 h-6 v12 l-14 -12 h-50 a8 8 0 0 1 -8 -8 v-24 a8 8 0 0 1 8 -8z" fill="#e2d5c1" stroke="#2b2622" stroke-width="4"/><path d="M104 88 c-9 -6 -14 -10 -14 -15 a6 6 0 0 1 14 -2 a6 6 0 0 1 14 2 c0 5 -5 9 -14 15z" fill="#d8b8ac" stroke="#2b2622" stroke-width="3"/></svg>
+          </div>
+          <span class="badge"><span class="en">⭐ proudest</span><span class="zh">⭐ 最骄傲</span></span>
+          <h3>Anchor</h3>
+          <p class="lead"><span class="en">An empathy agent that doesn't just <i>sound</i> caring 🫂</span><span class="zh">不只是「听起来很会安慰」的共情 agent 🫂</span></p>
+          <p><span class="en">It reads the emotion, plans how to support the person, writes a reply with a LoRA-tuned Qwen2.5-7B, then checks itself: empty sympathy? pretending "I've been there too"? rushing to advice? If something fails, it repairs the reply and checks again.</span><span class="zh">先读情绪、规划怎么支持对方，再用 LoRA 微调的 Qwen2.5-7B 写回复，然后自查：是不是空泛的安慰？有没有假装「我也经历过」？是不是急着给建议？哪里不过关就修，修完再验一遍。</span></p>
+          <div class="tags"><span class="chip">LoRA</span><span class="chip">Qwen2.5-7B</span><span class="chip">FastAPI</span><span class="chip">Streamlit</span></div>
+          <div class="card-links"><a href="https://github.com/JiayiWang0715/empathy">GitHub →</a></div>
+        </article>
+
+        <article class="big-card">
+          <div class="art art-ondelune" aria-hidden="true">
+            <span class="a-circle"></span><span class="a-rect"></span>
+            <div class="phone-art">
+              <div class="pa-bar"><span>Linda</span></div>
+              <div class="pa-msg client">挺喜欢的，但 3800 有点贵了，我看代购才 2900，你们能便宜点吗？</div>
+              <div class="pa-msg ca">Linda，您会犹豫我理解，3800 确实不算少……您哪天来沙龙，我陪您尝一杯，喝过再判断值不值？</div>
+            </div>
+          </div>
+          <span class="badge"><span class="en">▶ live demo</span><span class="zh">▶ 可在线试玩</span></span>
+          <h3><span class="en">Ondelune CA Assistant</span><span class="zh">月澜 CA 话术助手</span></h3>
+          <p class="lead"><span class="en">I taught an LLM to text like a luxury sales advisor 🥂</span><span class="zh">我教 AI 帮奢侈品顾问给客户发微信 🥂</span></p>
+          <p><span class="en">Then built three layers of checks to catch it when it gets weird: rules in code, an LLM judge, and me. Over two versions, drafts a human would send as-is went from 33% to 70%, and the AI judge caught 0 of the 15 bad ones. Humans still matter!</span><span class="zh">然后搭了三层检查专门抓它犯傻：代码规则、AI 裁判，还有我。两个版本下来，「可以直接发」从 33% 涨到 70%；人工判不能发的 15 条，AI 裁判一条都没抓到。人还是很重要！</span></p>
+          <div class="tags"><span class="chip">LLM workflow</span><span class="chip">RAG</span><span class="chip">LLM-as-judge</span><span class="chip">Human eval</span></div>
+          <div class="card-links"><a href="projects/ondelune/"><span class="en">Play with the demo →</span><span class="zh">去玩 demo →</span></a><a href="https://github.com/JiayiWang0715/ondelune-clienteling-assistant">GitHub →</a></div>
+        </article>
+      </div>
+
+      <div class="tiles">
+        <div class="tile">
+          <div class="art art-bee" aria-hidden="true">
+            <span class="a-circle"></span><span class="a-rect"></span>
+            <svg viewBox="0 0 160 120"><path d="M50 30 h60 l14 24 l-14 24 h-60 l-14 -24z" fill="#e2d5c1" stroke="#2b2622" stroke-width="4"/><path d="M42 54 h76" stroke="#2b2622" stroke-width="3"/><circle cx="80" cy="66" r="5" fill="#2b2622"/><g transform="translate(112 22)"><ellipse cx="0" cy="0" rx="13" ry="9" fill="#d8b8ac" stroke="#2b2622" stroke-width="3"/><path d="M-4 -8 v16 M4 -8 v16" stroke="#2b2622" stroke-width="3"/><ellipse cx="-4" cy="-13" rx="7" ry="5" fill="#fffdf9" stroke="#2b2622" stroke-width="2.5"/><ellipse cx="6" cy="-13" rx="7" ry="5" fill="#fffdf9" stroke="#2b2622" stroke-width="2.5"/></g><path d="M30 100 q12 -14 24 0 t24 0 t24 0 t24 0" fill="none" stroke="#8f6248" stroke-width="4" stroke-linecap="round"/></svg>
+          </div>
+          <h3>PollenPal Threat Radar</h3>
+          <p><span class="en">Hive inspections, camera data, sensors and weather → one early warning a beekeeper can act on. 🐝</span><span class="zh">蜂箱检查、摄像头、传感器和天气 → 一条养蜂人看得懂、能马上行动的预警 🐝</span></p>
+          <div class="tags"><span class="chip">AIoT</span><span class="chip">Data</span></div>
+        </div>
+        <div class="tile">
+          <div class="art art-flow" aria-hidden="true">
+            <span class="a-circle"></span><span class="a-rect"></span>
+            <svg viewBox="0 0 160 120"><g stroke="#2b2622" stroke-width="4"><rect x="12" y="20" width="40" height="28" rx="6" fill="#fffdf9"/><rect x="62" y="46" width="40" height="28" rx="6" fill="#e2d5c1"/><rect x="112" y="72" width="38" height="28" rx="6" fill="#d8b8ac"/><path d="M52 34 h10 v12 M102 60 h10 v12" fill="none"/></g><circle cx="132" cy="30" r="12" fill="#b4bca2" stroke="#2b2622" stroke-width="4"/><path d="M126 30 l4 4 l8 -8" fill="none" stroke="#2b2622" stroke-width="3"/></svg>
+          </div>
+          <h3>AI Marketing Growth Office</h3>
+          <p><span class="en">An agent workflow at Flowith, from trend research to content plan to human review to analytics. 📈</span><span class="zh">在 Flowith 做的 agent 工作流：趋势研究 → 内容计划 → 人工审核 → 数据分析 📈</span></p>
+          <div class="tags"><span class="chip">Agents</span><span class="chip">Product</span></div>
+        </div>
+        <div class="tile">
+          <div class="art art-robot" aria-hidden="true">
+            <span class="a-circle"></span><span class="a-rect"></span>
+            <svg viewBox="0 0 160 120"><path d="M24 96 h44" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/><rect x="36" y="80" width="20" height="16" rx="3" fill="#e2d5c1" stroke="#2b2622" stroke-width="4"/><path d="M46 80 L70 46 L104 40" fill="none" stroke="#2b2622" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="70" cy="46" r="7" fill="#d8b8ac" stroke="#2b2622" stroke-width="3"/><path d="M104 40 l10 -8 M104 40 l10 8" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/><path d="M118 40 C 130 60, 120 80, 138 98" fill="none" stroke="#8f6248" stroke-width="3" stroke-dasharray="4 6" stroke-linecap="round"/><circle cx="138" cy="98" r="5" fill="#8f6248"/></svg>
+          </div>
+          <h3><span class="en">Diffusion-based robot planning</span><span class="zh">基于扩散模型的机器人规划</span></h3>
+          <p><span class="en">Letting a diffusion model plan robot motion, and studying where sim and reality part ways. 🤖</span><span class="zh">让扩散模型给机器人规划动作，研究仿真和现实在哪里分道扬镳 🤖</span></p>
+          <div class="tags"><span class="chip">Robotics</span><span class="chip">Sim2Real</span></div>
+        </div>
+        <a class="tile" href="https://github.com/JiayiWang0715/PiFocus-Context-Aware-Focus-Risk-Estimation">
+          <div class="art art-pifocus" aria-hidden="true">
+            <span class="a-circle"></span><span class="a-rect"></span>
+            <svg viewBox="0 0 160 120"><rect x="22" y="22" width="116" height="74" rx="8" fill="#fffdf9" stroke="#2b2622" stroke-width="4"/><rect x="34" y="34" width="56" height="10" rx="3" fill="#8f6248"/><rect x="34" y="52" width="80" height="8" rx="3" fill="#cfc0aa"/><rect x="34" y="66" width="64" height="8" rx="3" fill="#cfc0aa"/><path d="M62 96 h36 l6 14 h-48z" fill="#2b2622"/><circle cx="128" cy="20" r="15" fill="#2b2622"/><circle cx="128" cy="20" r="7" fill="#d8b8ac"/><circle cx="128" cy="20" r="3" fill="#2b2622"/></svg>
+          </div>
+          <h3>PiFocus</h3>
+          <p><span class="en">Staring at your screen ≠ actually working. 👀 A Raspberry Pi camera plus which app you have open → a running "still on task?" score.</span><span class="zh">盯着屏幕 ≠ 在干活 👀 树莓派摄像头加上你正开着的应用 → 一个「还在干正事吗？」的实时分数。</span></p>
+          <div class="tags"><span class="chip">Raspberry Pi</span><span class="chip">OpenCV</span></div>
+          <span class="go">GitHub →</span>
+        </a>
+        <div class="tile">
+          <div class="art art-matrix" aria-hidden="true">
+            <span class="a-circle"></span><span class="a-rect"></span>
+            <svg viewBox="0 0 160 120"><path d="M30 20 h100 l-34 40 v34 l-32 14 v-48z" fill="#fffdf9" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/><g fill="#8f6248"><circle cx="52" cy="32" r="5"/><circle cx="72" cy="30" r="5"/><circle cx="92" cy="33" r="5"/><circle cx="110" cy="29" r="5"/></g><circle cx="80" cy="74" r="6" fill="#b4bca2" stroke="#2b2622" stroke-width="3"/></svg>
+          </div>
+          <h3><span class="en">Product Validation Workflow</span><span class="zh">选品验证工作流</span></h3>
+          <p><span class="en">A fuzzy "what should we sell?" turned into evidence, candidate scores, risk checks and a decision report. 🛒</span><span class="zh">把模糊的「我们该卖什么？」变成证据收集、候选打分、风险分析和一份决策报告 🛒</span></p>
+          <div class="tags"><span class="chip">Supabase</span><span class="chip">Notion</span></div>
+        </div>
+        <a class="tile" href="https://github.com/JiayiWang0715/marketing-intelligence-agent">
+          <div class="art art-mia" aria-hidden="true">
+            <span class="a-circle"></span><span class="a-rect"></span>
+            <svg viewBox="0 0 160 120"><g stroke="#2b2622" stroke-width="4"><rect x="14" y="16" width="42" height="54" rx="5" fill="#d8b8ac"/><rect x="62" y="30" width="42" height="54" rx="5" fill="#fffdf9"/><rect x="110" y="16" width="38" height="50" rx="5" fill="#b4bca2"/></g><g fill="#2b2622"><rect x="20" y="24" width="24" height="5" rx="2"/><rect x="68" y="38" width="28" height="5" rx="2"/><rect x="116" y="24" width="22" height="5" rx="2"/></g><circle cx="98" cy="88" r="20" fill="none" stroke="#2b2622" stroke-width="5"/><path d="M112 102 l16 14" stroke="#2b2622" stroke-width="7" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Marketing Intelligence Agent</h3>
+          <p><span class="en">Feed it a pile of ad images 🖼️, it reads them, groups the similar ones and tells you what they share.</span><span class="zh">丢给它一堆广告图 🖼️，它读图、归类，告诉你它们有什么共同点。</span></p>
+          <div class="tags"><span class="chip">OCR</span><span class="chip">Clustering</span></div>
+          <span class="go">GitHub →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIFE -->
+  <section id="life" class="block block-espresso">
+    <div class="wrap">
+      <h2 class="sec-title"><span class="hl hl-rose"><span class="en">Off the clock ☕</span><span class="zh">工作以外的我 ☕</span></span></h2>
+      <p class="sec-sub on-dark"><span class="en">LLMs are not my whole personality. Here's the rest.</span><span class="zh">LLM 不是我的全部，下面是剩下的部分。</span></p>
+      <div class="hobbies">
+        <div class="hobby"><span class="h-ico">📷</span><h3><span class="en">Photography</span><span class="zh">摄影</span></h3></div>
+        <div class="hobby"><span class="h-ico">🌲</span><h3><span class="en">Hiking & nature</span><span class="zh">徒步和自然</span></h3></div>
+        <div class="hobby"><span class="h-ico">🎶</span><h3><span class="en">Ukulele & singing</span><span class="zh">尤克里里和唱歌</span></h3></div>
+        <div class="hobby"><span class="h-ico">🎬</span><h3><span class="en">Films & literature</span><span class="zh">电影和文学</span></h3></div>
+        <div class="hobby"><span class="h-ico">🍫</span><h3><span class="en">Chocolate</span><span class="zh">巧克力</span></h3></div>
+      </div>
+
+      <div class="facts-row">
+        <div class="facts-card">
+          <h3><span class="en">Fun facts 🙃</span><span class="zh">冷知识 🙃</span></h3>
+          <ul>
+            <li><span class="en">I really, really love chocolate.</span><span class="zh">我真的、真的很爱吃巧克力。</span></li>
+            <li><span class="en">I stay curious about pretty much everything.</span><span class="zh">对一切保持好奇。</span></li>
+            <li><span class="en">I love walking with no destination.</span><span class="zh">喜欢漫无目的地散步。</span></li>
+            <li><span class="en">I'm often still doubting an idea while already building it.</span><span class="zh">经常一边怀疑一件事，一边已经开始认真研究怎么把它做出来。</span></li>
+            <li><span class="en">A beam of light or a quiet street corner will stop me mid-walk for a photo.</span><span class="zh">一束光、一个安静的街角，就能让我停下来拍照。</span></li>
+          </ul>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LENS -->
+  <section id="lens" class="block block-paper" hidden>
+    <div class="wrap">
+      <h2 class="sec-title"><span class="hl hl-clay"><span class="en">Through my lens 📷</span><span class="zh">我看见的世界 📷</span></span></h2>
+      <p class="sec-sub"><span class="en">Curiosity is how I move through the world.</span><span class="zh">好奇心是我理解世界的方式。</span></p>
+      <div class="gallery" id="gallery"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="hi" class="block block-sand">
+    <div class="wrap hi-grid">
+      <h2 class="hi-title"><span class="en">Say hi! 👋</span><span class="zh">打个招呼吧 👋</span></h2>
+      <div class="hi-links">
+        <a class="hi-row" href="mailto:iyaijelle@gmail.com"><span class="k"><span class="en">Email</span><span class="zh">邮箱</span></span><span class="v">iyaijelle@gmail.com</span><span class="arr">→</span></a>
+        <a class="hi-row" href="https://www.linkedin.com/in/jiayi-wang-450965293"><span class="k">LinkedIn</span><span class="v">jiayi-wang-450965293</span><span class="arr">→</span></a>
+        <a class="hi-row" href="https://github.com/JiayiWang0715"><span class="k">GitHub</span><span class="v">JiayiWang0715</span><span class="arr">→</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><span class="en">Made with ☕, 🍫 and way too many test cases.</span><span class="zh">用 ☕、🍫 和太多测试用例做成。</span></span>
+    <span>© 2026 Jiayi Wang · 王嘉仪</span>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script src="assets/home.js"></script>
+</body>
+</html>

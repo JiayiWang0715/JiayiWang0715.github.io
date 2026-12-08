@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ondelune CA Assistant · Jiayi Wang</title>
+<meta name="description" content="An LLM workflow that drafts WeChat clienteling messages for luxury Client Advisors, with rule checks, an LLM judge and blind human review. Browse all 50 test cases and try the rule checker.">
+<script>try{var l=localStorage.getItem("lang")}catch(e){}document.documentElement.dataset.lang=(l==="en"||l==="zh")?l:(/^zh/i.test(navigator.language||"")?"zh":"en");</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%238a6524'/%3E%3Ccircle cx='21' cy='12' r='11' fill='%23faf8f4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<span hidden data-title-en="Ondelune CA Assistant · Jiayi Wang" data-title-zh="月澜 CA 话术助手 · Jiayi Wang"></span>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../../"><span class="blob" aria-hidden="true"></span>Jiayi</a>
+    <nav class="nav">
+      <a class="hide-sm" href="#explore"><span class="en">Explore</span><span class="zh">用例</span></a>
+      <a class="hide-sm" href="#checker"><span class="en">Rule checker</span><span class="zh">规则检查</span></a>
+      <a href="https://github.com/JiayiWang0715/ondelune-clienteling-assistant">GitHub</a>
+      <span class="toggle" role="group" aria-label="Language"><button type="button" data-set-lang="en" aria-pressed="false">EN</button><button type="button" data-set-lang="zh" aria-pressed="false">中文</button></span>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow"><span class="en">Project · LLM workflow &amp; evaluation</span><span class="zh">项目 · LLM 工作流与评测</span></div>
+      <h1><span class="en">Ondelune CA Assistant</span><span class="zh">月澜 CA 话术助手</span></h1>
+      <p class="lede">
+        <span class="en">Drafts one-to-one WeChat messages for luxury Client Advisors, checks every draft against brand rules in code, has a second model grade it, and rewrites the ones that fail. Built around a fictional champagne house, <em>Maison Ondelune</em>.</span>
+        <span class="zh">为奢侈品客户顾问（CA）起草一对一的微信消息。每条草稿先过代码写的品牌规则，再由另一个模型打分，不合格的单条重写。品牌是虚构的香槟酒庄 Maison Ondelune（月澜香槟）。</span>
+      </p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#explore"><span class="en">Browse the 50 test cases</span><span class="zh">看 50 个测试用例</span></a>
+        <a class="btn" href="https://github.com/JiayiWang0715/ondelune-clienteling-assistant"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.66 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg><span class="en">Source code</span><span class="zh">源代码</span></a>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><div class="stat-num"><span class="from">33%</span><span class="arrow">→</span>70%</div><div class="stat-label"><span class="en">of drafts a human would send as-is</span><span class="zh">人工评审「可以直接发」</span></div></div>
+        <div class="stat"><div class="stat-num"><span class="from">26%</span><span class="arrow">→</span>3%</div><div class="stat-label"><span class="en">of drafts breaking a brand rule</span><span class="zh">草稿违反品牌规则</span></div></div>
+        <div class="stat"><div class="stat-num"><span class="from">48</span><span class="arrow">→</span>50<small>/50</small></div><div class="stat-label"><span class="en">send / warn / block decisions correct</span><span class="zh">「发 / 提醒 / 不发」判断正确</span></div></div>
+        <div class="stat"><div class="stat-num">0<small>/15</small></div><div class="stat-label"><span class="en">human-rejected drafts the LLM judge caught</span><span class="zh">人工判不能发的，AI 裁判抓到的条数</span></div></div>
+      </div>
+      <p class="small muted stats-note"><span class="en">v1 → v2 on the same 50 cases. Human grades: blind review of 30 drafts per version.</span><span class="zh">同一批 50 个用例，v1 → v2。人工等级来自每版 30 条消息的盲评。</span></p>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow"><span class="en">How it works</span><span class="zh">怎么做的</span></div>
+        <h2><span class="en">A fixed workflow, not an open-ended agent</span><span class="zh">固定流程，不是开放式 agent</span></h2>
+        <p><span class="en">Brand messaging has little room for surprises, so every step is predictable and auditable. The model's judgement only decides whether a draft gets rewritten.</span><span class="zh">品牌话术容不得意外，所以每一步都可预期、可追溯。模型的判断只决定一件事：这条要不要重写。</span></p>
+      </div>
+      <ol class="pipeline">
+        <li><b><span class="en">Pre-check</span><span class="zh">预检</span></b><span class="en">Block or flag: minors, bereavement, open complaints, a client who said no, tier mismatch</span><span class="zh">拦截或提醒：未成年、丧亲、未解决的投诉、客户拒绝过、层级不符</span></li>
+        <li><b><span class="en">Retrieve</span><span class="zh">检索</span></b><span class="en">Filter the catalogue for this client; pull two human-written examples for the scenario</span><span class="zh">按客户筛产品；取两条同场景的人工范例</span></li>
+        <li><b><span class="en">Generate</span><span class="zh">生成</span></b><span class="en">Three drafts in one call: warm, content, light</span><span class="zh">一次生成 3 条：温度型、内容型、轻量型</span></li>
+        <li class="hl"><b><span class="en">Layer 1 · Rules</span><span class="zh">第 1 层 · 规则</span></b><span class="en">Code checks tone, word lists, scenario rules, and that every product, year, price and date is in the input</span><span class="zh">代码检查语气、词表、场景规则，以及产品、年份、价格、日期是否都来自输入</span></li>
+        <li><b><span class="en">Layer 2 · Judge</span><span class="zh">第 2 层 · 裁判</span></b><span class="en">A second model scores 5 dimensions against a rubric</span><span class="zh">另一个模型按 rubric 给 5 个维度打分</span></li>
+        <li><b><span class="en">Rewrite</span><span class="zh">重写</span></b><span class="en">Only failing drafts, with the reasons attached, up to 2 rounds</span><span class="zh">只重写不合格的那条，带上原因，最多 2 轮</span></li>
+        <li><b><span class="en">Layer 3 · Humans</span><span class="zh">第 3 层 · 人工</span></b><span class="en">Blind review; each defect becomes a rule, an example or a rubric change</span><span class="zh">盲评；每个缺陷变成一条规则、一个范例或一处 rubric 修改</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="explore">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow"><span class="en">Explore the results</span><span class="zh">看结果</span></div>
+        <h2><span class="en">All 50 test cases, with real model output</span><span class="zh">50 个测试用例，全是模型真实输出</span></h2>
+        <p><span class="en">35 everyday cases and 15 edge cases. Pick one to see the input, the pre-check decision, the three drafts, their rule checks and judge scores, and any rewrites. Messages are in Chinese, as a CA would send them.</span><span class="zh">35 个常规用例 + 15 个边界用例。点开任意一个，可以看到输入、预检结论、3 条草稿、规则检查、裁判打分和重写过程。</span></p>
+      </div>
+      <div class="filters" id="filters" role="toolbar" aria-label="Filter cases"></div>
+      <p class="legend small muted"><span class="dot edge"></span> <span class="en">edge case</span><span class="zh">边界用例</span>　<span class="dot human"></span> <span class="en">reviewed by a human</span><span class="zh">有人工评审</span></p>
+      <div class="explorer">
+        <div class="case-list" id="caseList" role="listbox" aria-label="Test cases"></div>
+        <div class="case-detail" id="caseDetail" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="checker">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow"><span class="en">Try it</span><span class="zh">动手试试</span></div>
+        <h2><span class="en">Live rule checker</span><span class="zh">实时规则检查</span></h2>
+        <p><span class="en">Layer 1 runs entirely in your browser. Write or paste a message for one of the test clients and see which brand rules it breaks as you type. The LLM judge is not called here.</span><span class="zh">第 1 层规则完全在浏览器里运行。选一位测试客户，写或粘贴一条消息，边打字边看它违反了哪些品牌规则。这里不调用 AI 裁判。</span></p>
+      </div>
+      <div class="checker card">
+        <div class="checker-controls">
+          <label><span class="en">Client &amp; scenario</span><span class="zh">客户与场景</span>
+            <select id="ckCase"></select></label>
+          <label><span class="en">Style</span><span class="zh">风格</span>
+            <select id="ckStrategy"></select></label>
+        </div>
+        <div id="ckContext" class="ck-context"></div>
+        <textarea id="ckText" rows="4" spellcheck="false" aria-label="Message"></textarea>
+        <div class="ck-bar">
+          <span id="ckCount" class="small muted"></span>
+          <span class="ck-buttons">
+            <button type="button" class="btn" id="ckBad"><span class="en">Load a bad example</span><span class="zh">放一条反面例子</span></button>
+            <button type="button" class="btn" id="ckReset"><span class="en">Use the v2 draft</span><span class="zh">换回 v2 草稿</span></button>
+          </span>
+        </div>
+        <div id="ckResult" class="ck-result" aria-live="polite"></div>
+      </div>
+      <p class="small muted ck-note"><span class="en">A JavaScript port of <code>rules.py</code>. On 1,694 checks (every draft, rewrite and draft set in the repo, plus deliberately bad messages) it returns exactly the same violations as the Python version.</span><span class="zh">这是 <code>rules.py</code> 的 JavaScript 移植版。在 1,694 次检查上（仓库里每条草稿、每次重写、每组三条，外加故意写坏的消息），结果和 Python 版完全一致。</span></p>
+    </div>
+  </section>
+
+  <section id="learned">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow"><span class="en">What I learned</span><span class="zh">学到的东西</span></div>
+        <h2><span class="en">An LLM judge is not a reviewer — yet</span><span class="zh">AI 裁判还替代不了人</span></h2>
+      </div>
+      <div class="learn-grid">
+        <div>
+          <h3><span class="en">The judge was far too lenient</span><span class="zh">裁判太松</span></h3>
+          <p><span class="en">Across both versions, it caught none of the 15 drafts I judged unacceptable. The problems were tone, tact and subtext, not facts. So this is a drafting assistant; the CA decides what gets sent.</span><span class="zh">两个版本里，我判为不能发的 15 条，它一条都没抓到。问题都在语气、分寸和言外之意，不在事实。所以它是起草助手，发不发由 CA 决定。</span></p>
+        </div>
+        <div>
+          <h3><span class="en">Some failures were my own prompt</span><span class="zh">有些问题出在我自己的 prompt</span></h3>
+          <p><span class="en">Content-style drafts kept announcing "a little fun fact". The style brief literally asked for one. Rewriting it and adding human examples took that style from 4/10 to 10/10 ready-to-send.</span><span class="zh">内容型草稿总在「分享一个小知识」，原因是风格说明里就是这么写的。改掉它、再加上人工范例后，这类草稿「可以直接发」从 4/10 变成 10/10。</span></p>
+        </div>
+        <div>
+          <h3><span class="en">Short is the hardest</span><span class="zh">短消息最难写</span></h3>
+          <p><span class="en">The light style is now the weakest: 4 of the 7 unacceptable v2 drafts. Short and warm without sounding curt needs its own examples. That is the next fix.</span><span class="zh">轻量型现在最弱，v2 里 7 条不能发的有 4 条是它。又短又有温度、还不显得冷淡，需要专门的范例，这是下一步要改的。</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><span class="en">All brands, clients, products and conversations are fictional.</span><span class="zh">所有品牌、客户、产品和对话均为虚构。</span></span>
+    <span><a href="../../">← <span class="en">Jiayi Wang</span><span class="zh">回到主页</span></a></span>
+  </div>
+</footer>
+
+<script src="../../assets/site.js"></script>
+<script src="checker.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>
