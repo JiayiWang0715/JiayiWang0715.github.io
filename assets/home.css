@@ -209,3 +209,15 @@
 .hobby h3 { font-size: 18px; margin: 0; }
 @media (max-width: 900px) { .hobbies { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 560px) { .hobbies { grid-template-columns: repeat(2, 1fr); } }
+/* lens */
+.gallery { columns: 3 280px; column-gap: 18px; }
+.gallery figure { margin: 0 0 22px; break-inside: avoid; }
+.lens-open { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: 12px; overflow: hidden; }
+.lens-open img { width: 100%; height: auto; border-radius: 12px; transition: transform .4s ease; }
+.lens-open:hover img { transform: scale(1.03); }
+.gallery figcaption { font-size: 14px; color: var(--ink-2); margin-top: 8px; line-height: 1.45; }
+.lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(27,24,21,.92); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; }
+.lightbox[hidden] { display: none; }
+.lightbox img { max-width: min(1100px, 100%); max-height: 82vh; border-radius: 10px; }
+.lb-cap { color: #e9dfd2; margin-top: 14px; font-size: 15px; text-align: center; }
+.lb-close { position: absolute; top: 14px; right: 18px; font-size: 34px; line-height: 1; color: #f7f2ea; background: none; border: 0; cursor: pointer; }

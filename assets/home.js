@@ -67,3 +67,24 @@
 
   document.addEventListener("langchange", restartTyped);
 })();
+
+/* photo lightbox */
+(function () {
+  const lb = document.getElementById("lightbox");
+  const gal = document.getElementById("gallery");
+  if (!lb || !gal) return;
+  const img = lb.querySelector("img"), cap = lb.querySelector(".lb-cap");
+  let last = null;
+  function close() { lb.hidden = true; document.body.style.overflow = ""; if (last) last.focus(); }
+  gal.addEventListener("click", (e) => {
+    const b = e.target.closest(".lens-open"); if (!b) return;
+    last = b;
+    img.src = b.dataset.src; img.alt = b.querySelector("img").alt;
+    const fc = b.parentElement.querySelector("figcaption");
+    cap.innerHTML = fc ? fc.innerHTML : "";
+    lb.hidden = false; document.body.style.overflow = "hidden";
+    lb.querySelector(".lb-close").focus();
+  });
+  lb.addEventListener("click", (e) => { if (e.target === lb || e.target.closest(".lb-close")) close(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !lb.hidden) close(); });
+})();
