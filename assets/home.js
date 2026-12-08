@@ -88,3 +88,19 @@
   lb.addEventListener("click", (e) => { if (e.target === lb || e.target.closest(".lb-close")) close(); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !lb.hidden) close(); });
 })();
+
+/* project detail dialogs */
+(function () {
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-open]");
+    if (b) {
+      const d = document.getElementById(b.dataset.open);
+      if (d && d.showModal) { d.showModal(); document.body.style.overflow = "hidden"; }
+      return;
+    }
+    const c = e.target.closest(".pd-close");
+    if (c) { c.closest("dialog").close(); return; }
+    if (e.target.matches("dialog.pd")) e.target.close();   // click on backdrop
+  });
+  document.querySelectorAll("dialog.pd").forEach((d) => d.addEventListener("close", () => { document.body.style.overflow = ""; }));
+})();

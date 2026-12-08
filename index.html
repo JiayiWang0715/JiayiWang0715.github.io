@@ -8,7 +8,7 @@
 <script>try{var l=localStorage.getItem("lang")}catch(e){}document.documentElement.dataset.lang=(l==="en"||l==="zh")?l:(/^zh/i.test(navigator.language||"")?"zh":"en");</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2c8 0 14 6 14 14s-6 14-14 14H2V16C2 8 8 2 16 2z' fill='%23b98d6f'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css?v=3">
-<link rel="stylesheet" href="assets/home.css?v=3">
+<link rel="stylesheet" href="assets/home.css?v=5">
 </head>
 <body>
 <span hidden data-title-en="Jiayi Wang" data-title-zh="王嘉仪 Jiayi Wang"></span>
@@ -18,8 +18,8 @@
     <a class="brand" href="./"><span class="blob" aria-hidden="true"></span>Jiayi</a>
     <nav class="nav">
       <a class="hide-sm" href="#about"><span class="en">About</span><span class="zh">关于</span></a>
-      <a class="hide-sm" href="#path"><span class="en">Path</span><span class="zh">经历</span></a>
       <a class="hide-sm" href="#work"><span class="en">Work</span><span class="zh">项目</span></a>
+      <a class="hide-sm" href="#path"><span class="en">Story</span><span class="zh">经历</span></a>
       <a class="hide-sm" href="#life"><span class="en">Life</span><span class="zh">生活</span></a>
       <a class="hide-sm" href="#lens"><span class="en">Photos</span><span class="zh">摄影</span></a>
       <a class="hide-sm" href="#hi"><span class="en">Contact</span><span class="zh">联系</span></a>
@@ -65,8 +65,8 @@
           <span class="zh">我本科在哥大读<b>物理和哲学</b>，后来留下来读<b>电子工程硕士</b> 🎓。物理让我习惯用模型和数据看问题，哲学让我总想先问一句：我们到底在解决什么问题？</span>
         </p>
         <p class="big">
-          <span class="en">Since then I've worked on robots 🤖, AI agents, data products for beekeepers 🐝, and investment research. It looks scattered on paper, but it's one habit: I like finding where technology, the real world and what people actually need meet.</span>
-          <span class="zh">之后做过机器人 🤖、AI agent、给养蜂人用的数据产品 🐝，还做过投资研究。写在纸上看着有点散，其实是同一个习惯：我喜欢找技术、真实世界和人真正的需求交汇的那个点。</span>
+          <span class="en">These days I build AI agents, work on robots 🤖, and spend a lot of time checking whether models are actually any good.</span>
+          <span class="zh">现在我做 AI agent、研究机器人 🤖，也花很多时间检查模型到底靠不靠谱。</span>
         </p>
         <p class="big">
           <span class="en">Off the clock I'm usually taking photos 📷, hiking somewhere green, playing ukulele, or eating chocolate. Often all at once.</span>
@@ -99,78 +99,14 @@
     </div>
   </section>
 
-  <!-- PATH -->
-  <section id="path" class="block block-oat">
-    <div class="wrap">
-      <h2 class="sec-title"><span class="hl hl-ink"><span class="en">How I got here 🗺️</span><span class="zh">一路走来 🗺️</span></span></h2>
-      <p class="sec-sub"><span class="en">Shanghai → New York. A few rooms I've worked in, and what each one taught me.</span><span class="zh">上海 → 纽约。待过的几个地方，以及每个地方教会我的事。</span></p>
-
-      <div class="path">
-        <div class="path-group">
-          <h3 class="path-head"><span class="en">School</span><span class="zh">读书</span></h3>
-          <div class="path-cards">
-          <article class="stop">
-            <div class="stop-top"><h4>Columbia University</h4><span class="chip"><span class="en">expected Feb 2027</span><span class="zh">预计 2027 年 2 月毕业</span></span></div>
-            <p class="stop-role">M.S. Electrical Engineering</p>
-            <p><span class="en">AI, machine learning, signal processing and robotics. Mostly: how a model senses the world, makes a call, and survives inside a real system.</span><span class="zh">人工智能、机器学习、信号处理和机器人。说到底就是：模型怎么感知环境、做判断，然后在真实系统里活下来。</span></p>
-          </article>
-          <article class="stop">
-            <div class="stop-top"><h4>Columbia University</h4><span class="chip">GPA 3.8</span></div>
-            <p class="stop-role">B.A. Physics & Philosophy</p>
-            <p><span class="en">Two subjects that look far apart and turned out to be one way of thinking: evidence and models on one side, "wait, what are we assuming?" on the other.</span><span class="zh">两个看起来离得很远的专业，最后变成了同一种思考方式：一边是证据和模型，一边是「等等，我们默认了什么？」</span></p>
-          </article>
-          </div>
-        </div>
-
-        <div class="path-group">
-          <h3 class="path-head"><span class="en">Research</span><span class="zh">研究</span></h3>
-          <div class="path-cards">
-          <article class="stop">
-            <div class="stop-top"><h4>Mount Holyoke College</h4><span class="chip"><span class="en">Jun–Aug 2022</span><span class="zh">2022 年 6–8 月</span></span></div>
-            <p class="stop-role"><span class="en">Undergraduate Research Assistant · <a href="https://sites.google.com/mtholyoke.edu/nordstromlab">Nordstrom Lab</a> · South Hadley, MA</span><span class="zh">本科科研助理 · <a href="https://sites.google.com/mtholyoke.edu/nordstromlab">Nordstrom Lab</a> · 马萨诸塞州 South Hadley</span></p>
-            <p><span class="en">Programmed robot swarms 🐜 to study collective behavior and active-matter dynamics: how a crowd of simple robots moves as a group. Analyzed high-speed video of the experiments and presented the findings at the 2022 Mount Holyoke Summer Physics Conference.</span><span class="zh">给机器人集群 🐜 写程序，研究集体行为和活性物质动力学：一群简单的小机器人怎么作为整体运动。分析实验的高速摄像视频，整理结果，并在 2022 年 Mount Holyoke 暑期物理会议上做了报告。</span></p>
-          </article>
-          <article class="stop">
-            <div class="stop-top"><h4><span class="en">Robotics research</span><span class="zh">机器人研究</span></h4><span class="chip">🤖</span></div>
-            <p class="stop-role"><span class="en">Research Assistant · diffusion-based planning</span><span class="zh">科研助理 · 基于扩散模型的规划</span></p>
-            <p><span class="en">Ran experiments on using diffusion models to plan robot motion, and watched what happens when a method that works in simulation meets sensor noise, control error and real hardware. Spoiler: things drift. That gap is what got me hooked on Physical AI and on evaluating systems in the real world.</span><span class="zh">做用扩散模型给机器人规划动作的实验，也亲眼看到一个在仿真里成立的方法，碰上传感器噪声、控制误差和真实硬件之后会发生什么。剧透：会跑偏。正是这道鸿沟让我迷上了 Physical AI，以及怎么在真实环境里评估一个系统。</span></p>
-          </article>
-          </div>
-        </div>
-
-        <div class="path-group">
-          <h3 class="path-head"><span class="en">Work</span><span class="zh">工作</span></h3>
-          <div class="path-cards">
-          <article class="stop">
-            <div class="stop-top"><h4>Flowith</h4><span class="chip"><span class="en">AI product & agents</span><span class="zh">AI 产品与 Agent</span></span></div>
-            <p><span class="en">Designed agent workflows for growth: an "AI Marketing Growth Office" that runs from competitor research to a 7-day content plan, human review and analytics. A trend-to-content pipeline I worked on ran for over two weeks, shipped 10+ reviewed posts and helped a brand-new X account pass 300K impressions. 📈</span><span class="zh">设计面向增长的 Agent 工作流：「AI Marketing Growth Office」从竞品研究一路串到七天内容计划、人工审核和数据分析。参与的趋势到内容流程连续跑了两周多，产出十几篇审核过的内容，帮一个新的 X 账号拿到 30 万以上的累计曝光 📈</span></p>
-          </article>
-          <article class="stop">
-            <div class="stop-top"><h4>PollenPal</h4><span class="chip"><span class="en">software & data product</span><span class="zh">软件与数据产品</span></span></div>
-            <p><span class="en">Built data and AI features for beekeepers 🐝: hive inspections, camera data, bee traffic, device sensors and weather, turned into one answer: does this hive need you right now? Also spent a lot of time debugging swapped devices, missing sensors and misaligned timestamps. Real data is messy.</span><span class="zh">给养蜂人做数据和 AI 功能 🐝：把蜂箱检查、摄像头数据、蜂群流量、设备传感器和天气合成一个回答——这箱蜂现在需不需要你？也花了很多时间排查设备更换、传感器缺失、时间对不齐这些问题。真实数据就是很乱。</span></p>
-          </article>
-          <article class="stop">
-            <div class="stop-top"><h4>CDF Capital <span class="zh-name">创东方</span></h4><span class="chip"><span class="en">investment research</span><span class="zh">投资研究</span></span></div>
-            <p><span class="en">Industry research on AI applications, semiconductors, autos and laser engraving, plus founder interviews. Biggest lesson: "the tech works", "the business works" and "it's worth investing in" are three different questions.</span><span class="zh">做 AI 应用、半导体、汽车、激光雕刻等方向的行业研究，也参加创始人访谈。最大的收获：「技术成立」「商业成立」「值得投」是三个不同的问题。</span></p>
-          </article>
-          <article class="stop">
-            <div class="stop-top"><h4>Foxx Development</h4><span class="chip"><span class="en">smart buildings & IoT</span><span class="zh">智慧楼宇与 IoT</span></span></div>
-            <p><span class="en">Worked on smart-building and IoT scenarios, with real devices and real sensor data from real buildings.</span><span class="zh">参与智慧楼宇和 IoT 场景，接触真实建筑里的设备和传感器数据。</span></p>
-          </article>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- WORK -->
-  <section id="work" class="block block-paper">
+  <section id="work" class="block block-oat">
     <div class="wrap">
       <h2 class="sec-title"><span class="hl hl-ink"><span class="en">Things I've built 🔧</span><span class="zh">做过的东西 🔧</span></span></h2>
       <p class="sec-sub"><span class="en">Two I'm proudest of, then a few more.</span><span class="zh">先放最骄傲的两个，后面还有几个。</span></p>
 
       <div class="duo">
-        <article class="big-card">
+        <article class="big-card" data-key="anchor">
           <div class="art art-anchor" aria-hidden="true">
             <span class="a-circle"></span><span class="a-rect"></span>
             <svg viewBox="0 0 160 120"><path d="M20 22 h78 a10 10 0 0 1 10 10 v26 a10 10 0 0 1 -10 10 h-56 l-14 12 v-12 h-8 a10 10 0 0 1 -10 -10 v-26 a10 10 0 0 1 10 -10z" fill="#fffdf9" stroke="#2b2622" stroke-width="4"/><rect x="26" y="34" width="56" height="7" rx="3" fill="#cfc0aa"/><rect x="26" y="48" width="40" height="7" rx="3" fill="#cfc0aa"/><path d="M70 58 h70 a8 8 0 0 1 8 8 v24 a8 8 0 0 1 -8 8 h-6 v12 l-14 -12 h-50 a8 8 0 0 1 -8 -8 v-24 a8 8 0 0 1 8 -8z" fill="#e2d5c1" stroke="#2b2622" stroke-width="4"/><path d="M104 88 c-9 -6 -14 -10 -14 -15 a6 6 0 0 1 14 -2 a6 6 0 0 1 14 2 c0 5 -5 9 -14 15z" fill="#d8b8ac" stroke="#2b2622" stroke-width="3"/></svg>
@@ -180,10 +116,10 @@
           <p class="lead"><span class="en">An empathy agent that doesn't just <i>sound</i> caring 🫂</span><span class="zh">不只是「听起来很会安慰」的共情 agent 🫂</span></p>
           <p><span class="en">It reads the emotion, plans how to support the person, writes a reply with a LoRA-tuned Qwen2.5-7B, then checks itself: empty sympathy? pretending "I've been there too"? rushing to advice? If something fails, it repairs the reply and checks again.</span><span class="zh">先读情绪、规划怎么支持对方，再用 LoRA 微调的 Qwen2.5-7B 写回复，然后自查：是不是空泛的安慰？有没有假装「我也经历过」？是不是急着给建议？哪里不过关就修，修完再验一遍。</span></p>
           <div class="tags"><span class="chip">LoRA</span><span class="chip">Qwen2.5-7B</span><span class="chip">FastAPI</span><span class="chip">Streamlit</span></div>
-          <div class="card-links"><a href="https://github.com/JiayiWang0715/empathy">GitHub →</a></div>
+          <div class="card-links"><button type="button" class="more-btn" data-open="pd-anchor"><span class="en">See more</span><span class="zh">展开看看</span> <span aria-hidden="true">↗</span></button><a href="https://github.com/JiayiWang0715/empathy">GitHub →</a></div>
         </article>
 
-        <article class="big-card">
+        <article class="big-card" data-key="ondelune">
           <div class="art art-ondelune" aria-hidden="true">
             <span class="a-circle"></span><span class="a-rect"></span>
             <div class="phone-art">
@@ -197,12 +133,12 @@
           <p class="lead"><span class="en">I taught an LLM to text like a luxury sales advisor 🥂</span><span class="zh">我教 AI 帮奢侈品顾问给客户发微信 🥂</span></p>
           <p><span class="en">Then built three layers of checks to catch it when it gets weird: rules in code, an LLM judge, and me. Over two versions, drafts a human would send as-is went from 33% to 70%, and the AI judge caught 0 of the 15 bad ones. Humans still matter!</span><span class="zh">然后搭了三层检查专门抓它犯傻：代码规则、AI 裁判，还有我。两个版本下来，「可以直接发」从 33% 涨到 70%；人工判不能发的 15 条，AI 裁判一条都没抓到。人还是很重要！</span></p>
           <div class="tags"><span class="chip">LLM workflow</span><span class="chip">RAG</span><span class="chip">LLM-as-judge</span><span class="chip">Human eval</span></div>
-          <div class="card-links"><a href="projects/ondelune/"><span class="en">Play with the demo →</span><span class="zh">去玩 demo →</span></a><a href="https://github.com/JiayiWang0715/ondelune-clienteling-assistant">GitHub →</a></div>
+          <div class="card-links"><button type="button" class="more-btn" data-open="pd-ondelune"><span class="en">See more</span><span class="zh">展开看看</span> <span aria-hidden="true">↗</span></button><a href="projects/ondelune/"><span class="en">Play with the demo →</span><span class="zh">去玩 demo →</span></a><a href="https://github.com/JiayiWang0715/ondelune-clienteling-assistant">GitHub →</a></div>
         </article>
       </div>
 
       <div class="tiles">
-        <div class="tile">
+        <div class="tile" data-key="pollenpal">
           <div class="art art-bee" aria-hidden="true">
             <span class="a-circle"></span><span class="a-rect"></span>
             <svg viewBox="0 0 160 120"><path d="M50 30 h60 l14 24 l-14 24 h-60 l-14 -24z" fill="#e2d5c1" stroke="#2b2622" stroke-width="4"/><path d="M42 54 h76" stroke="#2b2622" stroke-width="3"/><circle cx="80" cy="66" r="5" fill="#2b2622"/><g transform="translate(112 22)"><ellipse cx="0" cy="0" rx="13" ry="9" fill="#d8b8ac" stroke="#2b2622" stroke-width="3"/><path d="M-4 -8 v16 M4 -8 v16" stroke="#2b2622" stroke-width="3"/><ellipse cx="-4" cy="-13" rx="7" ry="5" fill="#fffdf9" stroke="#2b2622" stroke-width="2.5"/><ellipse cx="6" cy="-13" rx="7" ry="5" fill="#fffdf9" stroke="#2b2622" stroke-width="2.5"/></g><path d="M30 100 q12 -14 24 0 t24 0 t24 0 t24 0" fill="none" stroke="#8f6248" stroke-width="4" stroke-linecap="round"/></svg>
@@ -210,8 +146,9 @@
           <h3>PollenPal Threat Radar</h3>
           <p><span class="en">Hive inspections, camera data, sensors and weather → one early warning a beekeeper can act on. 🐝</span><span class="zh">蜂箱检查、摄像头、传感器和天气 → 一条养蜂人看得懂、能马上行动的预警 🐝</span></p>
           <div class="tags"><span class="chip">AIoT</span><span class="chip">Data</span></div>
+          <div class="card-links"><button type="button" class="more-btn" data-open="pd-pollenpal"><span class="en">See more</span><span class="zh">展开看看</span> <span aria-hidden="true">↗</span></button></div>
         </div>
-        <div class="tile">
+        <div class="tile" data-key="flowith">
           <div class="art art-flow" aria-hidden="true">
             <span class="a-circle"></span><span class="a-rect"></span>
             <svg viewBox="0 0 160 120"><g stroke="#2b2622" stroke-width="4"><rect x="12" y="20" width="40" height="28" rx="6" fill="#fffdf9"/><rect x="62" y="46" width="40" height="28" rx="6" fill="#e2d5c1"/><rect x="112" y="72" width="38" height="28" rx="6" fill="#d8b8ac"/><path d="M52 34 h10 v12 M102 60 h10 v12" fill="none"/></g><circle cx="132" cy="30" r="12" fill="#b4bca2" stroke="#2b2622" stroke-width="4"/><path d="M126 30 l4 4 l8 -8" fill="none" stroke="#2b2622" stroke-width="3"/></svg>
@@ -219,8 +156,9 @@
           <h3>AI Marketing Growth Office</h3>
           <p><span class="en">An agent workflow at Flowith, from trend research to content plan to human review to analytics. 📈</span><span class="zh">在 Flowith 做的 agent 工作流：趋势研究 → 内容计划 → 人工审核 → 数据分析 📈</span></p>
           <div class="tags"><span class="chip">Agents</span><span class="chip">Product</span></div>
+          <div class="card-links"><button type="button" class="more-btn" data-open="pd-flowith"><span class="en">See more</span><span class="zh">展开看看</span> <span aria-hidden="true">↗</span></button></div>
         </div>
-        <div class="tile">
+        <div class="tile" data-key="diffusion">
           <div class="art art-robot" aria-hidden="true">
             <span class="a-circle"></span><span class="a-rect"></span>
             <svg viewBox="0 0 160 120"><path d="M24 96 h44" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/><rect x="36" y="80" width="20" height="16" rx="3" fill="#e2d5c1" stroke="#2b2622" stroke-width="4"/><path d="M46 80 L70 46 L104 40" fill="none" stroke="#2b2622" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="70" cy="46" r="7" fill="#d8b8ac" stroke="#2b2622" stroke-width="3"/><path d="M104 40 l10 -8 M104 40 l10 8" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/><path d="M118 40 C 130 60, 120 80, 138 98" fill="none" stroke="#8f6248" stroke-width="3" stroke-dasharray="4 6" stroke-linecap="round"/><circle cx="138" cy="98" r="5" fill="#8f6248"/></svg>
@@ -228,8 +166,9 @@
           <h3><span class="en">Diffusion-based robot planning</span><span class="zh">基于扩散模型的机器人规划</span></h3>
           <p><span class="en">Letting a diffusion model plan robot motion, and studying where sim and reality part ways. 🤖</span><span class="zh">让扩散模型给机器人规划动作，研究仿真和现实在哪里分道扬镳 🤖</span></p>
           <div class="tags"><span class="chip">Robotics</span><span class="chip">Sim2Real</span></div>
+          <div class="card-links"><button type="button" class="more-btn" data-open="pd-diffusion"><span class="en">See more</span><span class="zh">展开看看</span> <span aria-hidden="true">↗</span></button></div>
         </div>
-        <a class="tile" href="https://github.com/JiayiWang0715/PiFocus-Context-Aware-Focus-Risk-Estimation">
+        <div class="tile" data-key="pifocus">
           <div class="art art-pifocus" aria-hidden="true">
             <span class="a-circle"></span><span class="a-rect"></span>
             <svg viewBox="0 0 160 120"><rect x="22" y="22" width="116" height="74" rx="8" fill="#fffdf9" stroke="#2b2622" stroke-width="4"/><rect x="34" y="34" width="56" height="10" rx="3" fill="#8f6248"/><rect x="34" y="52" width="80" height="8" rx="3" fill="#cfc0aa"/><rect x="34" y="66" width="64" height="8" rx="3" fill="#cfc0aa"/><path d="M62 96 h36 l6 14 h-48z" fill="#2b2622"/><circle cx="128" cy="20" r="15" fill="#2b2622"/><circle cx="128" cy="20" r="7" fill="#d8b8ac"/><circle cx="128" cy="20" r="3" fill="#2b2622"/></svg>
@@ -237,9 +176,9 @@
           <h3>PiFocus</h3>
           <p><span class="en">Staring at your screen ≠ actually working. 👀 A Raspberry Pi camera plus which app you have open → a running "still on task?" score.</span><span class="zh">盯着屏幕 ≠ 在干活 👀 树莓派摄像头加上你正开着的应用 → 一个「还在干正事吗？」的实时分数。</span></p>
           <div class="tags"><span class="chip">Raspberry Pi</span><span class="chip">OpenCV</span></div>
-          <span class="go">GitHub →</span>
-        </a>
-        <div class="tile">
+          <div class="card-links"><button type="button" class="more-btn" data-open="pd-pifocus"><span class="en">See more</span><span class="zh">展开看看</span> <span aria-hidden="true">↗</span></button><a href="https://github.com/JiayiWang0715/PiFocus-Context-Aware-Focus-Risk-Estimation">GitHub →</a></div>
+        </div>
+        <div class="tile" data-key="matrix">
           <div class="art art-matrix" aria-hidden="true">
             <span class="a-circle"></span><span class="a-rect"></span>
             <svg viewBox="0 0 160 120"><path d="M30 20 h100 l-34 40 v34 l-32 14 v-48z" fill="#fffdf9" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/><g fill="#8f6248"><circle cx="52" cy="32" r="5"/><circle cx="72" cy="30" r="5"/><circle cx="92" cy="33" r="5"/><circle cx="110" cy="29" r="5"/></g><circle cx="80" cy="74" r="6" fill="#b4bca2" stroke="#2b2622" stroke-width="3"/></svg>
@@ -247,8 +186,9 @@
           <h3><span class="en">Product Validation Workflow</span><span class="zh">选品验证工作流</span></h3>
           <p><span class="en">A fuzzy "what should we sell?" turned into evidence, candidate scores, risk checks and a decision report. 🛒</span><span class="zh">把模糊的「我们该卖什么？」变成证据收集、候选打分、风险分析和一份决策报告 🛒</span></p>
           <div class="tags"><span class="chip">Supabase</span><span class="chip">Notion</span></div>
+          <div class="card-links"><button type="button" class="more-btn" data-open="pd-matrix"><span class="en">See more</span><span class="zh">展开看看</span> <span aria-hidden="true">↗</span></button></div>
         </div>
-        <a class="tile" href="https://github.com/JiayiWang0715/marketing-intelligence-agent">
+        <div class="tile" data-key="mia">
           <div class="art art-mia" aria-hidden="true">
             <span class="a-circle"></span><span class="a-rect"></span>
             <svg viewBox="0 0 160 120"><g stroke="#2b2622" stroke-width="4"><rect x="14" y="16" width="42" height="54" rx="5" fill="#d8b8ac"/><rect x="62" y="30" width="42" height="54" rx="5" fill="#fffdf9"/><rect x="110" y="16" width="38" height="50" rx="5" fill="#b4bca2"/></g><g fill="#2b2622"><rect x="20" y="24" width="24" height="5" rx="2"/><rect x="68" y="38" width="28" height="5" rx="2"/><rect x="116" y="24" width="22" height="5" rx="2"/></g><circle cx="98" cy="88" r="20" fill="none" stroke="#2b2622" stroke-width="5"/><path d="M112 102 l16 14" stroke="#2b2622" stroke-width="7" stroke-linecap="round"/></svg>
@@ -256,8 +196,47 @@
           <h3>Marketing Intelligence Agent</h3>
           <p><span class="en">Feed it a pile of ad images 🖼️, it reads them, groups the similar ones and tells you what they share.</span><span class="zh">丢给它一堆广告图 🖼️，它读图、归类，告诉你它们有什么共同点。</span></p>
           <div class="tags"><span class="chip">OCR</span><span class="chip">Clustering</span></div>
-          <span class="go">GitHub →</span>
-        </a>
+          <div class="card-links"><button type="button" class="more-btn" data-open="pd-mia"><span class="en">See more</span><span class="zh">展开看看</span> <span aria-hidden="true">↗</span></button><a href="https://github.com/JiayiWang0715/marketing-intelligence-agent">GitHub →</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="path" class="block block-paper">
+    <div class="wrap journey">
+      <div class="journey-side" aria-hidden="true">
+        <div class="route">
+          <span class="stop-pin">🏙️ <span class="en">Shanghai</span><span class="zh">上海</span></span>
+          <span class="stop-pin">🗽 <span class="en">New York</span><span class="zh">纽约</span></span>
+          <span class="stop-pin">🐜 South Hadley</span>
+          <span class="stop-pin">🗽 <span class="en">New York, again</span><span class="zh">又回到纽约</span></span>
+        </div>
+      </div>
+      <div class="journey-text">
+        <h2 class="sec-title"><span class="hl hl-ink"><span class="en">How did I end up here? 🗺️</span><span class="zh">我是怎么走到这里的？🗺️</span></span></h2>
+
+        <p class="big">
+          <span class="en">I came from Shanghai to New York to study <span class="hl hl-sand">physics and philosophy at Columbia</span> 🎓. One explains how the world works; the other keeps asking whether we're even asking the right question. I liked both too much to pick one.</span>
+          <span class="zh">我从上海来到纽约，在<span class="hl hl-sand">哥大读物理和哲学</span> 🎓。一个解释世界怎么运转，一个总在追问我们是不是问对了问题。两个都太喜欢，就都读了。</span>
+        </p>
+        <p class="big">
+          <span class="en">One summer I went to the <a href="https://sites.google.com/mtholyoke.edu/nordstromlab">Nordstrom Lab</a> at Mount Holyoke, out in South Hadley, and programmed a swarm of little robots 🐜 to see how they move as a crowd. I spent a lot of time staring at high-speed video, then presented what we found at the 2022 Mount Holyoke Summer Physics Conference.</span>
+          <span class="zh">有一个夏天，我去了 South Hadley 的 Mount Holyoke 学院，在 <a href="https://sites.google.com/mtholyoke.edu/nordstromlab">Nordstrom Lab</a> 给一群小机器人 🐜 写程序，看它们作为一个整体怎么移动。花了很多时间盯着高速摄像视频，最后在 2022 年 Mount Holyoke 暑期物理会议上讲了我们的发现。</span>
+        </p>
+        <p class="big">
+          <span class="en">That's how robots got me. I'm now doing an <span class="hl hl-sand">M.S. in Electrical Engineering at Columbia</span> (finishing in Feb 2027), where I've worked on diffusion-based robot planning and learned the hard way that simulation and reality never quite agree. 🤖</span>
+          <span class="zh">机器人就是这样把我拐走的。现在我在<span class="hl hl-sand">哥大读电子工程硕士</span>（2027 年 2 月毕业），做过基于扩散模型的机器人规划，也亲身体会到：仿真和现实永远差那么一点 🤖</span>
+        </p>
+        <p class="big">
+          <span class="en">Along the way I've also designed AI agent workflows at <b>Flowith</b> 📈 (one helped a brand-new X account pass 300K impressions), built data tools for beekeepers at <b>PollenPal</b> 🐝, done investment research at <b>CDF Capital</b> 💼, and worked with sensors in smart buildings at <b>Foxx Development</b> 🏢.</span>
+          <span class="zh">一路上我还在 <b>Flowith</b> 设计过 AI agent 工作流 📈（其中一个帮新的 X 账号拿到了 30 万以上的曝光），在 <b>PollenPal</b> 给养蜂人做数据工具 🐝，在<b>创东方</b>做投资研究 💼，在 <b>Foxx Development</b> 跟智慧楼宇里的传感器打交道 🏢。</span>
+        </p>
+        <p class="big">
+          <span class="en">Different rooms, same question: where do technology, the real world and what people actually need meet?</span>
+          <span class="zh">换了很多地方，其实一直在想同一个问题：技术、真实世界和人真正的需求，在哪里交汇？</span>
+        </p>
+        <p class="small muted journey-note"><span class="en">The formal version lives on <a href="https://www.linkedin.com/in/jiayi-wang-450965293">LinkedIn</a>.</span><span class="zh">正式版的履历在 <a href="https://www.linkedin.com/in/jiayi-wang-450965293">LinkedIn</a> 上。</span></p>
       </div>
     </div>
   </section>
@@ -286,7 +265,6 @@
             <li><span class="en">A beam of light or a quiet street corner will stop me mid-walk for a photo.</span><span class="zh">一束光、一个安静的街角，就能让我停下来拍照。</span></li>
           </ul>
         </div>
-      </div>
       </div>
     </div>
   </section>
@@ -323,6 +301,156 @@
       </div>
     </div>
   </section>
+<!-- PROJECT DETAILS -->
+<dialog class="pd" id="pd-anchor" aria-labelledby="pd-anchor-t">
+<div class="pd-inner">
+<button type="button" class="pd-close" aria-label="Close">×</button>
+<h3 id="pd-anchor-t"><span class="en">Anchor</span><span class="zh">Anchor</span></h3>
+<p class="pd-lead"><span class="en">An empathy agent that thinks before it comforts, and checks itself before it sends.</span><span class="zh">一个先想清楚再安慰人、发出去之前还会自查的共情 agent。</span></p>
+<p><span class="en">You tell it how you feel; it answers the way a good friend would. Behind the chat box is a FastAPI backend with a two-stage pipeline, plus a Streamlit chat UI and an offline demo.</span><span class="zh">你跟它说说心情，它像好朋友那样回你。聊天框背后是一个 FastAPI 后端，跑一条两阶段的流水线，另外配了 Streamlit 聊天界面和离线 demo。</span></p>
+<h4><span class="en">How it works</span><span class="zh">怎么做的</span></h4><ol class="pd-steps">
+<li><b><span class="en">Read the feeling</span><span class="zh">读情绪</span></b><span><span class="en">A GoEmotions classifier picks up what the person is feeling.</span><span class="zh">GoEmotions 分类器先判断对方是什么情绪。</span></span></li>
+<li><b><span class="en">Plan before speaking</span><span class="zh">先想再说</span></b><span><span class="en">An understanding layer decides how to support them.</span><span class="zh">理解层先规划：这时候该怎么支持对方。</span></span></li>
+<li><b><span class="en">Write a draft</span><span class="zh">写初稿</span></b><span><span class="en">Qwen2.5-7B-Instruct (4-bit via Unsloth) with a LoRA adapter writes the first reply.</span><span class="zh">Qwen2.5-7B-Instruct（4-bit，用 Unsloth 加载）加上 LoRA adapter 写出第一版回复。</span></span></li>
+<li><b><span class="en">Check itself</span><span class="zh">自查</span></b><span><span class="en">A validator looks for three failures: empty sympathy, claiming it has been through the same thing, rushing to give advice.</span><span class="zh">校验器专门找三种毛病：空泛的安慰、假装自己也经历过、急着给建议。</span></span></li>
+<li><b><span class="en">Fix or send</span><span class="zh">修了再发</span></b><span><span class="en">If something fails, it rewrites the reply; if not, it sends it.</span><span class="zh">哪里不过关就重写，过关了才发出去。</span></span></li>
+</ol>
+<h4><span class="en">Built with</span><span class="zh">用到的</span></h4><p class="pd-stack">Python 3.11 · FastAPI · PyTorch · Unsloth · Hugging Face PEFT · Streamlit</p>
+<h4><span class="en">Materials</span><span class="zh">物料</span></h4><div class="pd-links">
+<a class="btn" href="https://github.com/JiayiWang0715/empathy"><span class="en">Code on GitHub</span><span class="zh">GitHub 代码</span> →</a>
+</div>
+</div></dialog>
+<dialog class="pd" id="pd-ondelune" aria-labelledby="pd-ondelune-t">
+<div class="pd-inner">
+<button type="button" class="pd-close" aria-label="Close">×</button>
+<h3 id="pd-ondelune-t"><span class="en">Ondelune CA Assistant</span><span class="zh">月澜 CA 话术助手</span></h3>
+<p class="pd-lead"><span class="en">Teaching an LLM to text clients like a luxury sales advisor, and catching it when it slips.</span><span class="zh">教 AI 像奢侈品顾问那样给客户发微信，并在它说错话的时候抓住它。</span></p>
+<p><span class="en">Give it a client profile, a scenario and the chat history; it writes three WeChat drafts in different styles (warm, content, light). The brand, a champagne house called Maison Ondelune, is made up.</span><span class="zh">给它客户档案、场景和聊天记录，它写出三条不同风格的微信草稿（温度型、内容型、轻量型）。品牌月澜香槟是虚构的。</span></p>
+<h4><span class="en">How it works</span><span class="zh">怎么做的</span></h4><ol class="pd-steps">
+<li><b><span class="en">Pre-check</span><span class="zh">预检</span></b><span><span class="en">Should this message be sent at all? Minors, bereavement, a client who already said no…</span><span class="zh">这条该不该发？未成年、刚失去亲人、客户已经说过不要……</span></span></li>
+<li><b><span class="en">Retrieve</span><span class="zh">检索</span></b><span><span class="en">Pick the right products for this client and two human-written example messages.</span><span class="zh">挑出适合这位客户的产品，再找两条人写的范例。</span></span></li>
+<li><b><span class="en">Generate</span><span class="zh">生成</span></b><span><span class="en">Three drafts in one go.</span><span class="zh">一次写三条。</span></span></li>
+<li><b><span class="en">Rules in code</span><span class="zh">代码规则</span></b><span><span class="en">Tone, word lists, scenario rules, and a check that every product, year, price and date is really in the input.</span><span class="zh">检查语气、词表、场景规则，还要核对每个产品、年份、价格、日期是不是真的来自输入。</span></span></li>
+<li><b><span class="en">LLM judge</span><span class="zh">AI 裁判</span></b><span><span class="en">A second model scores five dimensions.</span><span class="zh">另一个模型按 5 个维度打分。</span></span></li>
+<li><b><span class="en">Rewrite</span><span class="zh">重写</span></b><span><span class="en">Only the failing draft gets rewritten, up to two rounds.</span><span class="zh">只重写不合格的那条，最多两轮。</span></span></li>
+<li><b><span class="en">Me</span><span class="zh">人工</span></b><span><span class="en">Blind human review. Every problem I found became a rule, an example or a rubric change.</span><span class="zh">我做盲评，发现的每个问题都变成一条规则、一个范例或一处评分标准。</span></span></li>
+</ol>
+<div class="pd-facts">
+<div><b>33% → 70%</b><span class="en">drafts a human would send as-is</span><span class="zh">人工评审「可以直接发」</span></div>
+<div><b>26% → 3%</b><span class="en">drafts breaking a brand rule</span><span class="zh">违反品牌规则的草稿</span></div>
+<div><b>0 / 15</b><span class="en">bad drafts the AI judge caught</span><span class="zh">AI 裁判抓到的坏消息</span></div>
+</div>
+<h4><span class="en">Built with</span><span class="zh">用到的</span></h4><p class="pd-stack">Python · DeepSeek · Qwen · Kimi · pydantic · openpyxl</p>
+<h4><span class="en">Materials</span><span class="zh">物料</span></h4><div class="pd-links">
+<a class="btn" href="projects/ondelune/"><span class="en">Interactive demo: all 50 test cases</span><span class="zh">在线 demo：50 个测试用例</span> →</a>
+<a class="btn" href="https://github.com/JiayiWang0715/ondelune-clienteling-assistant"><span class="en">Code on GitHub</span><span class="zh">GitHub 代码</span> →</a>
+<a class="btn" href="https://github.com/JiayiWang0715/ondelune-clienteling-assistant/blob/main/docs/evaluation.md"><span class="en">Evaluation write-up</span><span class="zh">评测报告</span> →</a>
+<a class="btn" href="https://github.com/JiayiWang0715/ondelune-clienteling-assistant/blob/main/docs/test_set_design.md"><span class="en">How the 50 test cases were designed</span><span class="zh">50 个测试用例是怎么设计的</span> →</a>
+</div>
+</div></dialog>
+<dialog class="pd" id="pd-pollenpal" aria-labelledby="pd-pollenpal-t">
+<div class="pd-inner">
+<button type="button" class="pd-close" aria-label="Close">×</button>
+<h3 id="pd-pollenpal-t"><span class="en">PollenPal Threat Radar</span><span class="zh">PollenPal 蜂群预警</span></h3>
+<p class="pd-lead"><span class="en">Turning everything a hive tells us into one question a beekeeper actually cares about: do I need to go out there today?</span><span class="zh">把蜂箱能告诉我们的一切，变成养蜂人真正关心的一个问题：我今天要不要去看看？</span></p>
+<p><span class="en">Built at PollenPal, a data and AI product for beekeepers. The data comes from many places at once, and none of it is tidy.</span><span class="zh">在 PollenPal 做的，一个给养蜂人用的数据和 AI 产品。数据来自很多地方，没有一样是整齐的。</span></p>
+<h4><span class="en">How it works</span><span class="zh">怎么做的</span></h4><ol class="pd-steps">
+<li><b><span class="en">Hive inspections</span><span class="zh">蜂箱检查</span></b><span><span class="en">What the beekeeper saw last time.</span><span class="zh">养蜂人上次看到了什么。</span></span></li>
+<li><b><span class="en">Camera data</span><span class="zh">摄像头</span></b><span><span class="en">Images from the hive.</span><span class="zh">蜂箱的图像。</span></span></li>
+<li><b><span class="en">Bee traffic</span><span class="zh">蜂群流量</span></b><span><span class="en">How many bees go in and out.</span><span class="zh">进出的蜜蜂有多少。</span></span></li>
+<li><b><span class="en">Device sensors</span><span class="zh">设备传感器</span></b><span><span class="en">Readings from the hardware on the hive.</span><span class="zh">蜂箱上设备的读数。</span></span></li>
+<li><b><span class="en">Weather</span><span class="zh">天气</span></b><span><span class="en">Because bees care about the weather too.</span><span class="zh">因为蜜蜂也看天气。</span></span></li>
+<li><b><span class="en">One answer</span><span class="zh">一个答案</span></b><span><span class="en">What's happening, why, and whether to act now.</span><span class="zh">发生了什么、为什么、现在要不要动手。</span></span></li>
+</ol>
+<h4><span class="en">What I did</span><span class="zh">我做了什么</span></h4><p><span class="en">I worked out how these signals combine into a risk call, and chased down the messy parts: swapped devices, switched models, missing sensors, bad images, timestamps that don't line up, and weather effects.</span><span class="zh">我负责弄清这些信号怎么合成一个风险判断，也去追那些乱七八糟的问题：设备换过、模型切换、传感器缺数据、图片质量差、时间对不上、天气的影响。</span></p>
+<h4><span class="en">Built with</span><span class="zh">用到的</span></h4><p class="pd-stack">AIoT · data pipelines · computer vision</p>
+<p class="pd-note"><span class="en">Company project, so no internal data here.</span><span class="zh">公司项目，这里不放内部数据。</span></p>
+</div></dialog>
+<dialog class="pd" id="pd-flowith" aria-labelledby="pd-flowith-t">
+<div class="pd-inner">
+<button type="button" class="pd-close" aria-label="Close">×</button>
+<h3 id="pd-flowith-t"><span class="en">AI Marketing Growth Office</span><span class="zh">AI 增长办公室</span></h3>
+<p class="pd-lead"><span class="en">An agent workflow that runs a small marketing team's week, with a human signing off on every post.</span><span class="zh">一个能把小型市场团队一周的活串起来的 agent 工作流，每条内容发出去前都有人把关。</span></p>
+<p><span class="en">Built at Flowith. I organised competitor research, user feedback, account status, the content plan, human review and performance analysis into one flow, and made an interactive prototype of it.</span><span class="zh">在 Flowith 做的。我把竞品研究、用户反馈、账号状态、内容计划、人工审核和数据分析串成一条完整流程，并做了可交互的原型。</span></p>
+<h4><span class="en">How it works</span><span class="zh">怎么做的</span></h4><ol class="pd-steps">
+<li><b><span class="en">Onboarding</span><span class="zh">上手</span></b><span><span class="en">Tell it about the business.</span><span class="zh">先告诉它你的业务。</span></span></li>
+<li><b><span class="en">Agent setup</span><span class="zh">设置 Agent</span></b><span><span class="en">Decide what each agent does.</span><span class="zh">定好每个 agent 干什么。</span></span></li>
+<li><b><span class="en">7-day plan</span><span class="zh">七天计划</span></b><span><span class="en">A week of content, planned.</span><span class="zh">排好一周的内容。</span></span></li>
+<li><b><span class="en">Human review</span><span class="zh">人工审核</span></b><span><span class="en">Nothing goes out without a person saying yes.</span><span class="zh">没人点头，什么都不发。</span></span></li>
+<li><b><span class="en">Analytics</span><span class="zh">数据分析</span></b><span><span class="en">See what worked and feed it back.</span><span class="zh">看哪些有效，再反馈回去。</span></span></li>
+</ol>
+<div class="pd-facts">
+<div><b>2+ weeks</b><span class="en">a trend-to-content pipeline kept running</span><span class="zh">趋势到内容的流程连续跑了两周多</span></div>
+<div><b>10+</b><span class="en">reviewed posts shipped</span><span class="zh">篇审核过的内容</span></div>
+<div><b>300K+</b><span class="en">impressions for a brand-new X account</span><span class="zh">新 X 账号的累计曝光</span></div>
+</div>
+<h4><span class="en">Built with</span><span class="zh">用到的</span></h4><p class="pd-stack">AI agents · workflow design · prototyping</p>
+<p class="pd-note"><span class="en">Company project, so only a non-confidential summary here.</span><span class="zh">公司项目，这里只放不涉密的概述。</span></p>
+</div></dialog>
+<dialog class="pd" id="pd-diffusion" aria-labelledby="pd-diffusion-t">
+<div class="pd-inner">
+<button type="button" class="pd-close" aria-label="Close">×</button>
+<h3 id="pd-diffusion-t"><span class="en">Diffusion-based robot planning</span><span class="zh">基于扩散模型的机器人规划</span></h3>
+<p class="pd-lead"><span class="en">Letting a diffusion model plan how a robot moves, then watching what happens when it meets the real world.</span><span class="zh">让扩散模型来规划机器人怎么动，再看它碰上真实世界会怎样。</span></p>
+<p><span class="en">Research in a robotics lab. I worked on understanding the model's outputs, running experiments, and comparing how it behaves in simulation versus on a real robot.</span><span class="zh">在机器人实验室做的研究。我的工作是理解模型输出、跑实验，比较它在仿真里和在真机上的表现。</span></p>
+<h4><span class="en">How it works</span><span class="zh">怎么做的</span></h4><ol class="pd-steps">
+<li><b><span class="en">Plan</span><span class="zh">规划</span></b><span><span class="en">The diffusion model generates actions or a motion plan.</span><span class="zh">扩散模型生成动作或运动规划。</span></span></li>
+<li><b><span class="en">Simulate</span><span class="zh">仿真</span></b><span><span class="en">Run it where everything is clean.</span><span class="zh">先在一切都很干净的环境里跑。</span></span></li>
+<li><b><span class="en">Go real</span><span class="zh">上真机</span></b><span><span class="en">Then on hardware, with sensor noise, a changing environment, control error and real limits.</span><span class="zh">再到真实硬件上：有传感器噪声、环境在变、控制有误差、硬件有限制。</span></span></li>
+<li><b><span class="en">Find the gaps</span><span class="zh">找差距</span></b><span><span class="en">Where does it fail, and why do perception, planning and execution drift apart?</span><span class="zh">它在哪些场景会失败？感知、规划和执行为什么会对不上？</span></span></li>
+</ol>
+<h4><span class="en">Built with</span><span class="zh">用到的</span></h4><p class="pd-stack">Robotics · diffusion models · sim2real</p>
+</div></dialog>
+<dialog class="pd" id="pd-pifocus" aria-labelledby="pd-pifocus-t">
+<div class="pd-inner">
+<button type="button" class="pd-close" aria-label="Close">×</button>
+<h3 id="pd-pifocus-t"><span class="en">PiFocus</span><span class="zh">PiFocus</span></h3>
+<p class="pd-lead"><span class="en">Looking at your screen isn't the same as working. PiFocus tries to tell the difference.</span><span class="zh">盯着屏幕不等于在干活，PiFocus 想分辨这两者。</span></p>
+<p><span class="en">A local research prototype on a Raspberry Pi. Camera-only models couldn't tell whether someone was actually on task, so it also looks at what's open on the laptop.</span><span class="zh">跑在树莓派上的本地研究原型。只靠摄像头的模型分不出人是不是在做正事，所以它还会看电脑上开着什么。</span></p>
+<h4><span class="en">How it works</span><span class="zh">怎么做的</span></h4><ol class="pd-steps">
+<li><b><span class="en">Camera features</span><span class="zh">摄像头特征</span></b><span><span class="en">OpenCV pulls out brightness, blur, face ratio, movement and a focus score.</span><span class="zh">OpenCV 提取亮度、模糊度、人脸占比、动作和专注分。</span></span></li>
+<li><b><span class="en">Attention model</span><span class="zh">注意力模型</span></b><span><span class="en">Machine learning plus a few rules estimate visual attention.</span><span class="zh">机器学习加几条规则，估计视觉注意力。</span></span></li>
+<li><b><span class="en">Laptop activity</span><span class="zh">电脑活动</span></b><span><span class="en">With consent, log which app and window are open.</span><span class="zh">在本人同意的前提下，记录正在用的应用和窗口。</span></span></li>
+<li><b><span class="en">Fusion</span><span class="zh">融合</span></b><span><span class="en">Combine both into states like "focused on task" or "present but off task", with a running risk score.</span><span class="zh">把两边合成「专注在任务上」「人在但没做正事」这样的状态，并累积风险分。</span></span></li>
+<li><b><span class="en">Dashboard</span><span class="zh">仪表盘</span></b><span><span class="en">A Streamlit dashboard shows it live.</span><span class="zh">用 Streamlit 仪表盘实时显示。</span></span></li>
+</ol>
+<h4><span class="en">Built with</span><span class="zh">用到的</span></h4><p class="pd-stack">Python · Raspberry Pi · OpenCV · scikit-learn · pandas · Streamlit</p>
+<h4><span class="en">Materials</span><span class="zh">物料</span></h4><div class="pd-links">
+<a class="btn" href="https://github.com/JiayiWang0715/PiFocus-Context-Aware-Focus-Risk-Estimation"><span class="en">Code on GitHub</span><span class="zh">GitHub 代码</span> →</a>
+</div>
+</div></dialog>
+<dialog class="pd" id="pd-matrix" aria-labelledby="pd-matrix-t">
+<div class="pd-inner">
+<button type="button" class="pd-close" aria-label="Close">×</button>
+<h3 id="pd-matrix-t"><span class="en">Product Validation Workflow</span><span class="zh">选品验证工作流</span></h3>
+<p class="pd-lead"><span class="en">"What should we sell next?" turned from a hunch into a decision report.</span><span class="zh">把「下一个卖什么？」从一种直觉变成一份决策报告。</span></p>
+<p><span class="en">An e-commerce product-selection workflow. Fuzzy requirements go in; evidence, scores, risks and a recommendation come out.</span><span class="zh">一个电商选品工作流。模糊的需求进去，证据、打分、风险和建议出来。</span></p>
+<h4><span class="en">How it works</span><span class="zh">怎么做的</span></h4><ol class="pd-steps">
+<li><b><span class="en">Collect evidence</span><span class="zh">收集证据</span></b><span><span class="en">Gather what's known about each candidate.</span><span class="zh">把每个候选品的信息找齐。</span></span></li>
+<li><b><span class="en">Score</span><span class="zh">打分</span></b><span><span class="en">Rate the candidates side by side.</span><span class="zh">把候选品放在一起打分。</span></span></li>
+<li><b><span class="en">Check risks</span><span class="zh">查风险</span></b><span><span class="en">What could go wrong with each one.</span><span class="zh">每个候选品可能出什么问题。</span></span></li>
+<li><b><span class="en">Store</span><span class="zh">存档</span></b><span><span class="en">Everything lands in Supabase.</span><span class="zh">所有数据存进 Supabase。</span></span></li>
+<li><b><span class="en">Report</span><span class="zh">出报告</span></b><span><span class="en">A decision report in Notion.</span><span class="zh">在 Notion 里生成决策报告。</span></span></li>
+</ol>
+<h4><span class="en">Built with</span><span class="zh">用到的</span></h4><p class="pd-stack">Supabase · Notion · LLM workflow</p>
+</div></dialog>
+<dialog class="pd" id="pd-mia" aria-labelledby="pd-mia-t">
+<div class="pd-inner">
+<button type="button" class="pd-close" aria-label="Close">×</button>
+<h3 id="pd-mia-t"><span class="en">Marketing Intelligence Agent</span><span class="zh">Marketing Intelligence Agent</span></h3>
+<p class="pd-lead"><span class="en">Hand it a pile of ads and it tells you what they have in common.</span><span class="zh">丢给它一堆广告，它告诉你这些广告有什么共同点。</span></p>
+<p><span class="en">An AI pipeline that pulls marketing insights out of advertisement images.</span><span class="zh">一条从广告图片里提取营销洞察的 AI 流水线。</span></p>
+<h4><span class="en">How it works</span><span class="zh">怎么做的</span></h4><ol class="pd-steps">
+<li><b><span class="en">Read</span><span class="zh">读图</span></b><span><span class="en">OCR pulls the text out of each ad.</span><span class="zh">OCR 把每张广告里的字读出来。</span></span></li>
+<li><b><span class="en">Describe</span><span class="zh">提特征</span></b><span><span class="en">Extract features from text and images.</span><span class="zh">从文字和图片里提取特征。</span></span></li>
+<li><b><span class="en">Group</span><span class="zh">归类</span></b><span><span class="en">Cluster ads that look or sound alike.</span><span class="zh">把看起来、读起来相似的广告聚在一起。</span></span></li>
+<li><b><span class="en">Explain</span><span class="zh">解释</span></b><span><span class="en">Analyse and retrieve what each group shares.</span><span class="zh">分析并检索每一类的共同点。</span></span></li>
+</ol>
+<h4><span class="en">Built with</span><span class="zh">用到的</span></h4><p class="pd-stack">Python · OCR · NLP · clustering · RAG</p>
+<h4><span class="en">Materials</span><span class="zh">物料</span></h4><div class="pd-links">
+<a class="btn" href="https://github.com/JiayiWang0715/marketing-intelligence-agent"><span class="en">Code on GitHub</span><span class="zh">GitHub 代码</span> →</a>
+</div>
+</div></dialog>
 </main>
 
 <footer>
@@ -333,6 +461,6 @@
 </footer>
 
 <script src="assets/site.js?v=3"></script>
-<script src="assets/home.js?v=3"></script>
+<script src="assets/home.js?v=5"></script>
 </body>
 </html>
